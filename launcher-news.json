@@ -7,13 +7,6 @@
       "body": "Im Launcher und im Minecraft-Hauptmen\u00FC schneit es jetzt. Dazu gibt\u2019s den rot-wei\u00DFen Weihnachtsgru\u00DF im Launcher, fein abgerundete MSG-Glossy-Men\u00FCs und einen Fix f\u00FCr den Absturz bei \u201EIm HUD platzieren\u201C. Der Spielstart wurde optimiert, alte Logs werden automatisch aufger\u00E4umt und gesendete Werbung erscheint mit Uhrzeit im MSG-Reiter \u201EWerbung\u201C.\n\nFrohe Weihnachtszeit und viel Spa\u00DF beim Spielen!",
       "status": "Neu",
       "updatedAt": "2026-12-01T17:13:24.6821466+00:00"
-    },
-    {
-      "id": "release-v1.1.81-beta",
-      "title": "Tegnas Launcher v1.1.81-beta ist da",
-      "body": "Im Tegnas Launcher v1.1.81-beta kannst du f\u00FCr Minecraft 26.3 zwei Werbevorlagen gemeinsam aktivieren und alle 10 bis 20 Minuten abwechselnd senden lassen. Die Vorschau zeigt, wie viel vom 256-Zeichen-Limit deine Nachricht inklusive Farbcodes und Handelschat-Pr\u00E4fix belegt. Beim ersten Serverbeitritt erinnert dich auf Wunsch der MSG-Reiter \u201EWerbung\u201C.",
-      "status": "Neu",
-      "updatedAt": "2026-11-26T21:55:59.2834821+00:00"
     }
   ]
 }
