@@ -2,6 +2,13 @@
   "schema": 1,
   "items": [
     {
+      "id": "release-v1.2.2-beta",
+      "title": "Tegnas Launcher v1.2.2-beta ist da",
+      "body": "Mit v1.2.2-beta kannst du alle Profile auf Mod-Updates pr\u00FCfen und siehst direkt, was du installieren kannst und warum etwas blockiert ist. Du entscheidest, welche kompatiblen Updates du installierst. Und wenn du einfach nur spielen willst: Der Start wartet nicht auf die Mod-Pr\u00FCfung.",
+      "status": "Neu",
+      "updatedAt": "2026-12-06T22:02:06.6698304+00:00"
+    },
+    {
       "id": "release-v1.2.0-beta",
       "title": "\uD83C\uDF84 Tegnas Launcher v1.2.0-beta ist da!",
       "body": "Im Launcher und im Minecraft-Hauptmen\u00FC schneit es jetzt. Dazu gibt\u2019s den rot-wei\u00DFen Weihnachtsgru\u00DF im Launcher, fein abgerundete MSG-Glossy-Men\u00FCs und einen Fix f\u00FCr den Absturz bei \u201EIm HUD platzieren\u201C. Der Spielstart wurde optimiert, alte Logs werden automatisch aufger\u00E4umt und gesendete Werbung erscheint mit Uhrzeit im MSG-Reiter \u201EWerbung\u201C.\n\nFrohe Weihnachtszeit und viel Spa\u00DF beim Spielen!",
