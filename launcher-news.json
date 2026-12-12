@@ -2,6 +2,13 @@
   "schema": 1,
   "items": [
     {
+      "id": "release-v1.2.15-beta",
+      "title": "Tegnas Launcher v1.2.15-beta ist da",
+      "body": "\uD83D\uDE80 Tegnas Launcher 1.2.15-beta ist da!\n\n\uD83C\uDFAE Minecraft 26.4 ist jetzt als Vanilla oder Fabric verf\u00FCgbar. Die passende Fabric API kommt bei neuen 26.4-Fabric-Profilen automatisch mit rein.\n\n\uD83E\uDDE9 Bei Alle Profile pr\u00FCfen siehst du direkt, welche Mods ein Update bekommen.\n\n\uD83C\uDFA8 Unter Meine Skins bl\u00E4tterst du mit dem Mausrad durch deine Skins. Nach dem Wechsel ist das neue Kopf-Icon sofort da.",
+      "status": "Neu",
+      "updatedAt": "2026-12-12T09:29:33.7499767+00:00"
+    },
+    {
       "id": "release-v1.2.2-beta",
       "title": "Tegnas Launcher v1.2.2-beta ist da",
       "body": "Mit v1.2.2-beta kannst du alle Profile auf Mod-Updates pr\u00FCfen und siehst direkt, was du installieren kannst und warum etwas blockiert ist. Du entscheidest, welche kompatiblen Updates du installierst. Und wenn du einfach nur spielen willst: Der Start wartet nicht auf die Mod-Pr\u00FCfung.",
