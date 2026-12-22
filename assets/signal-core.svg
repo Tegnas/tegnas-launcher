@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="960" viewBox="0 0 1040 960" fill="none" role="img" aria-label="Abstrakte technische Tegnas-Signal-Visualisierung">
+<defs>
+<linearGradient id="metal" x1="140" y1="100" x2="915" y2="825" gradientUnits="userSpaceOnUse"><stop stop-color="#42464D"/><stop offset=".23" stop-color="#1A1D22"/><stop offset=".55" stop-color="#303238"/><stop offset="1" stop-color="#08090B"/></linearGradient>
+<linearGradient id="rim" x1="80" y1="140" x2="800" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#C9CAD2"/><stop offset=".27" stop-color="#34373D"/><stop offset=".51" stop-color="#858891"/><stop offset=".7" stop-color="#121319"/><stop offset="1" stop-color="#747780"/></linearGradient>
+<linearGradient id="plate" x1="250" y1="220" x2="650" y2="730" gradientUnits="userSpaceOnUse"><stop stop-color="#60636B"/><stop offset=".18" stop-color="#1E2027"/><stop offset=".68" stop-color="#111217"/><stop offset="1" stop-color="#3D404A"/></linearGradient>
+<linearGradient id="violet" x1="180" y1="220" x2="880" y2="770" gradientUnits="userSpaceOnUse"><stop stop-color="#F0DBFF"/><stop offset=".35" stop-color="#A888FF"/><stop offset="1" stop-color="#6731F1"/></linearGradient>
+<radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="translate(520 465) rotate(90) scale(330)" gradientUnits="userSpaceOnUse"><stop stop-color="#9E6CFF" stop-opacity=".14"/><stop offset="1" stop-color="#9E6CFF" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#969AA7" opacity=".34"/></pattern>
+<pattern id="brush" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#fff" stroke-opacity=".028"/></pattern>
+<filter id="shadow" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="30" stdDeviation="30" flood-color="#000" flood-opacity=".82"/></filter>
+<filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="520" cy="465" r="330" fill="url(#core)"/>
+<g opacity=".4" stroke="#4F505B" stroke-width="1"><circle cx="520" cy="470" r="360" stroke-dasharray="4 12"/><circle cx="520" cy="470" r="395" stroke-dasharray="1 9"/><path d="M520 38V122M520 818V920M60 470H145M895 470H975M195 144L245 194M795 744L845 794M195 794L245 744M795 194L845 144"/></g>
+<g opacity=".7" stroke="#7D7E8C" stroke-width="1.5"><path d="M68 190H175L231 246M63 728H166L220 675M812 241L883 170H980M813 698L885 770H976"/><circle cx="68" cy="190" r="4" fill="#B5B6C2"/><circle cx="63" cy="728" r="4" fill="#B5B6C2"/><circle cx="980" cy="170" r="4" fill="#B5B6C2"/><circle cx="976" cy="770" r="4" fill="#B5B6C2"/></g>
+<g transform="rotate(-13 520 470)" filter="url(#shadow)">
+<rect x="194" y="146" width="652" height="650" rx="72" fill="#040406" stroke="#505159" stroke-width="2"/>
+<rect x="194" y="122" width="652" height="650" rx="72" fill="url(#metal)" stroke="url(#rim)" stroke-width="2.5"/><rect x="208" y="136" width="624" height="622" rx="62" fill="url(#brush)" stroke="#62646D" stroke-opacity=".55"/>
+<path d="M265 158H463L471 169H569L577 158H775M237 190V352L250 364V569L237 580V698M798 190V352L785 364V569L798 580V698M265 735H463L471 724H569L577 735H775" stroke="#B2B4BF" stroke-opacity=".28" stroke-width="1"/>
+<g fill="#0B0B10" stroke="#6D6F79"><circle cx="264" cy="192" r="9"/><circle cx="776" cy="192" r="9"/><circle cx="264" cy="704" r="9"/><circle cx="776" cy="704" r="9"/></g><g stroke="#797986"><path d="M260 188l8 8m-8 0l8-8M772 188l8 8m-8 0l8-8M260 700l8 8m-8 0l8-8M772 700l8 8m-8 0l8-8"/></g>
+<rect x="295" y="222" width="450" height="450" rx="55" fill="#07080C" stroke="#4A4D58" stroke-width="2"/>
+<rect x="310" y="237" width="420" height="420" rx="45" fill="url(#plate)" stroke="url(#rim)" stroke-width="2"/><rect x="322" y="249" width="396" height="396" rx="35" fill="url(#dots)" opacity=".55"/>
+<rect x="341" y="268" width="358" height="358" rx="28" fill="#0B0B10" stroke="#686A77"/>
+<path d="M352 318V297Q352 279 372 279H420M620 279H668Q688 279 688 299V318M688 576V597Q688 615 668 615H620M420 615H372Q352 615 352 595V576" stroke="url(#violet)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M404 360L520 294L636 360V495L520 562L404 495V360Z" stroke="#A987FF" stroke-opacity=".12" stroke-width="10"/>
+<path d="M404 360L520 294L636 360V495L520 562L404 495V360Z" stroke="url(#violet)" stroke-width="2.5"/>
+<path d="M439 382L520 335L601 382V474L520 521L439 474V382Z" fill="#121018" stroke="#C1A9FF" stroke-width="1.5"/>
+<path d="M462 387H572V407H536V477H510V407H462V387Z" fill="url(#violet)"/>
+<path d="M540 420H583V461L553 478H540V457L563 444V438H540V420Z" fill="#D9CCFF" opacity=".8"/>
+<g fill="#B5B7BE"><circle cx="462" cy="589" r="2"/><circle cx="478" cy="589" r="2"/><circle cx="494" cy="589" r="2"/><circle cx="510" cy="589" r="2"/><circle cx="526" cy="589" r="2"/><circle cx="542" cy="589" r="2"/><circle cx="558" cy="589" r="2"/><circle cx="574" cy="589" r="2"/></g>
+<g fill="#656772"><rect x="213" y="382" width="14" height="136" rx="5"/><rect x="813" y="382" width="14" height="136" rx="5"/><rect x="451" y="141" width="138" height="7" rx="3"/><rect x="451" y="744" width="138" height="7" rx="3"/></g>
+<g stroke="#BA8FFF" stroke-width="2.5" stroke-linecap="round"><path d="M239 260v65M239 611v55M801 260v65M801 611v55"/><path d="M304 151h78M658 151h78M304 738h78M658 738h78"/></g>
+<g fill="#D8C2FF" filter="url(#glow)"><circle cx="238" cy="344" r="3"/><circle cx="238" cy="593" r="3"/><circle cx="802" cy="344" r="3"/><circle cx="802" cy="593" r="3"/></g>
+<g font-family="monospace" font-size="12" font-weight="700" fill="#C5C6CC" letter-spacing="3"><text x="275" y="210">TG / CORE</text><text x="646" y="693">SYSTEM_01</text></g>
+</g>
+<g font-family="monospace" font-size="12" letter-spacing="2" fill="#B3B2C1"><text x="66" y="173">01 / LAUNCHER</text><text x="67" y="751">02 / CLIENT</text><text x="785" y="153">03 / CLOUD</text><text x="800" y="794">TG — SIGNAL</text></g>
+</svg>
