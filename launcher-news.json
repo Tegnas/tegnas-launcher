@@ -2,6 +2,13 @@
   "schema": 1,
   "items": [
     {
+      "id": "release-v1.2.33-beta",
+      "title": "Tegnas Launcher v1.2.33-beta ist da",
+      "body": "Wir arbeiten aktuell an der Performance und Benutzerfreundlichkeit des Tegnas Clients. Neu in Version 1.2.33 Beta sind das \u00FCberarbeitete Werbungsstudio, ein einheitliches Glossy-Design f\u00FCr MSG und HUD sowie die direkte Kopierfunktion im Minecraft-Chat. \uD83D\uDC9C",
+      "status": "Neu",
+      "updatedAt": "2026-12-22T17:17:06.830031+00:00"
+    },
+    {
       "id": "release-v1.2.15-beta",
       "title": "Tegnas Launcher v1.2.15-beta ist da",
       "body": "\uD83D\uDE80 Tegnas Launcher 1.2.15-beta ist da!\n\n\uD83C\uDFAE Minecraft 26.4 ist jetzt als Vanilla oder Fabric verf\u00FCgbar. Die passende Fabric API kommt bei neuen 26.4-Fabric-Profilen automatisch mit rein.\n\n\uD83E\uDDE9 Bei Alle Profile pr\u00FCfen siehst du direkt, welche Mods ein Update bekommen.\n\n\uD83C\uDFA8 Unter Meine Skins bl\u00E4tterst du mit dem Mausrad durch deine Skins. Nach dem Wechsel ist das neue Kopf-Icon sofort da.",
