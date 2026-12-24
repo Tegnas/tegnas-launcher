@@ -2,6 +2,13 @@
   "schema": 1,
   "items": [
     {
+      "id": "0d7444817a884d41a213e225445a4062",
+      "title": "\uD83C\uDF84 Tegnas Aktuell \uD83C\uDF84",
+      "body": "Ich w\u00FCnsche euch und euren Familien frohe Weihnachten, besinnliche Feiertage und viele sch\u00F6ne Momente mit euren Liebsten. Vielen Dank f\u00FCr eure Unterst\u00FCtzung, eure Treue und die gemeinsame Zeit. \u2764\uFE0F\n\nGenie\u00DFt die Feiertage und lasst es euch gut gehen!\n\nEuer Tegnas \u2728",
+      "status": "Neu",
+      "updatedAt": "2026-12-24T22:01:50.5816101+00:00"
+    },
+    {
       "id": "release-v1.2.33-beta",
       "title": "Tegnas Launcher v1.2.33-beta ist da",
       "body": "Wir arbeiten aktuell an der Performance und Benutzerfreundlichkeit des Tegnas Clients. Neu in Version 1.2.33 Beta sind das \u00FCberarbeitete Werbungsstudio, ein einheitliches Glossy-Design f\u00FCr MSG und HUD sowie die direkte Kopierfunktion im Minecraft-Chat. \uD83D\uDC9C",
